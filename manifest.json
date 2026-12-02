@@ -1,0 +1,738 @@
+{
+ "channelId": "6b0f82958541f09ecb14dced",
+ "organizationId": "6b0ee90a67a5ff5431c72375",
+ "posts": [
+  {
+   "date": "2026-12-04",
+   "time": "08:00",
+   "dueAt": "2026-12-04T08:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "Código que funciona é o mínimo. Código que o próximo dev entende sem precisar te chamar é o que faz diferença no time.\n\nNome de variável claro, função pequena e comentário só onde a lógica não é óbvia já resolvem muito.\n\nConcorda? Comenta aqui.\n\n#javascript #js #programacao #dev #devbrasil",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p1-frase.jpg",
+      "metadata": {
+       "altText": "Código bom não é o que funciona. É o que o próximo dev entende."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:00",
+   "dueAt": "2026-12-04T12:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "Optional chaining (?.) e nullish coalescing (??): dois operadores que acabam com aquela escada de if.\n\n?. acessa propriedades sem quebrar quando algo no caminho é null ou undefined.\n?? define um valor padrão só quando o valor é null ou undefined (diferente do ||, que também troca 0 e texto vazio).\n\nNo ServiceNow, eles funcionam em scripts com o modo ECMAScript 2021 (ES12) ativo.\n\n#javascript #js #programacao #dev #devbrasil #servicenow",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p2-carrossel-1.jpg",
+      "metadata": {
+       "altText": "Optional chaining e nullish coalescing"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p2-carrossel-2.jpg",
+      "metadata": {
+       "altText": "Escada de if para acessar propriedade"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p2-carrossel-3.jpg",
+      "metadata": {
+       "altText": "user?.address?.city"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p2-carrossel-4.jpg",
+      "metadata": {
+       "altText": "input ?? 'Sem nome'"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p2-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Uso no ServiceNow com ES12"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p2-carrossel-6.jpg",
+      "metadata": {
+       "altText": "Salvou? Comenta"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:30",
+   "dueAt": "2026-12-04T12:30:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/s1-story-1230.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "time": "19:00",
+   "dueAt": "2026-12-04T19:00:00-03:00",
+   "instagramType": "reel",
+   "schedulingType": "notification",
+   "shouldShareToFeed": true,
+   "text": "O que chegou no JavaScript com o ES2025, aprovado em junho de 2025:\n\nMétodos de Set: union, intersection, difference e outros.\nIterator helpers: map, filter e take direto em iteradores.\nPromise.try para começar cadeias de Promise.\nRegExp.escape para usar texto com segurança dentro de regex.\n\nE o ES2026 já foi aprovado em junho de 2026. Quer um post sobre ele?\n\n#javascript #js #programacao #dev #devbrasil #es2025",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/p3-reels.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "time": "21:00",
+   "dueAt": "2026-12-04T21:00:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-04/s2-story-21h.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "08:00",
+   "dueAt": "2026-12-05T08:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "Por onde começar no ServiceNow, em 4 passos:\n\n1. Crie uma Personal Developer Instance (PDI), grátis, para praticar.\n2. Faça as trilhas oficiais de aprendizado.\n3. Aprenda JavaScript de verdade, porque é a base dos scripts da plataforma.\n4. Mire na CSA, a certificação de entrada mais comum.\n\nEm qual passo você está? Comenta aqui.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia #carreiraemti",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p1-carrossel-1.jpg",
+      "metadata": {
+       "altText": "Por onde começar no ServiceNow"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p1-carrossel-2.jpg",
+      "metadata": {
+       "altText": "Crie sua PDI grátis"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p1-carrossel-3.jpg",
+      "metadata": {
+       "altText": "Faça as trilhas oficiais"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p1-carrossel-4.jpg",
+      "metadata": {
+       "altText": "Aprenda JavaScript"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p1-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Certificação CSA"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p1-carrossel-6.jpg",
+      "metadata": {
+       "altText": "Bora começar?"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "12:00",
+   "dueAt": "2026-12-05T12:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "GlideRecord é a forma de consultar e gravar dados das tabelas do ServiceNow usando JavaScript.\n\nO básico: cria a consulta, define o filtro com addQuery ou addEncodedQuery, executa com query() e percorre com next().\n\nBoas práticas: setLimit() nos testes, getValue() para ler valores e GlideAggregate quando o objetivo é contar.\n\nSalva para consultar depois.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia #gliderecord",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p2-carrossel-1.jpg",
+      "metadata": {
+       "altText": "GlideRecord: o básico"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p2-carrossel-2.jpg",
+      "metadata": {
+       "altText": "Estrutura de uma consulta"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p2-carrossel-3.jpg",
+      "metadata": {
+       "altText": "addEncodedQuery"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p2-carrossel-4.jpg",
+      "metadata": {
+       "altText": "Boas práticas"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p2-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Salva para consultar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "12:30",
+   "dueAt": "2026-12-05T12:30:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/s1-story-1230.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "19:00",
+   "dueAt": "2026-12-05T19:00:00-03:00",
+   "instagramType": "reel",
+   "schedulingType": "notification",
+   "shouldShareToFeed": true,
+   "text": "map, filter e reduce em 30 segundos:\n\nmap transforma cada item da lista.\nfilter mantém só os itens que passam no teste.\nreduce junta tudo em um único valor.\n\nSalva para lembrar e manda para aquele amigo que ainda usa for para tudo.\n\n#javascript #js #programacao #dev #devbrasil",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/p3-reels.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "time": "21:00",
+   "dueAt": "2026-12-05T21:00:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-05/s2-story-21h.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "08:00",
+   "dueAt": "2026-12-06T08:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "Pergunta do domingo: você usa JavaScript no trabalho?\n\nFront-end, back-end, ServiceNow, automação ou ainda só estudando? Conta aqui, quero conhecer quem acompanha o perfil.\n\n#javascript #js #programacao #dev #devbrasil",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p1-frase.jpg",
+      "metadata": {
+       "altText": "Você usa JavaScript no trabalho? Conta aqui nos comentários."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "12:00",
+   "dueAt": "2026-12-06T12:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "5 erros comuns em Business Rules (e como evitar):\n\n1. current.update() em before: não precisa, as alterações já são salvas.\n2. Rodar em toda atualização: use condições.\n3. Lógica de tela no servidor: isso é papel de Client Script ou UI Policy.\n4. Valores fixos no código: prefira sys_properties.\n5. Travar o usuário com tarefa pesada: avalie uma Business Rule async.\n\nQual desses você já encontrou por aí? Comenta o número.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia #businessrule",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-1.jpg",
+      "metadata": {
+       "altText": "5 erros comuns em Business Rules"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-2.jpg",
+      "metadata": {
+       "altText": "current.update() em before"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-3.jpg",
+      "metadata": {
+       "altText": "Rodar em toda atualização"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-4.jpg",
+      "metadata": {
+       "altText": "Lógica de tela no servidor"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Valores fixos no código"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-6.jpg",
+      "metadata": {
+       "altText": "Tarefa pesada travando o usuário"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p2-carrossel-7.jpg",
+      "metadata": {
+       "altText": "Qual desses você já viu?"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "12:30",
+   "dueAt": "2026-12-06T12:30:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/s1-story-1230.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "19:00",
+   "dueAt": "2026-12-06T19:00:00-03:00",
+   "instagramType": "reel",
+   "schedulingType": "notification",
+   "shouldShareToFeed": true,
+   "text": "Arrow function x function: qual a diferença?\n\nA arrow tem sintaxe curta, não tem this próprio (usa o de onde foi criada) e não pode ser usada com new.\n\nRegra prática: arrow para callbacks, function para métodos que dependem do this.\n\n#javascript #js #programacao #dev #devbrasil",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/p3-reels.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "21:00",
+   "dueAt": "2026-12-06T21:00:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-06/s2-story-21h.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "08:00",
+   "dueAt": "2026-12-07T08:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "O que vem por aí no @mavelar.dev nas próximas semanas:\n\nJavaScript: fundamentos, recursos modernos e erros comuns.\nServiceNow: GlideRecord, Business Rules, Client Scripts e integrações.\nNovidades: versões do JavaScript e releases do ServiceNow.\n\nTem algum tema que você quer ver primeiro? Comenta aqui.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p1-carrossel-1.jpg",
+      "metadata": {
+       "altText": "O que vem por aí"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p1-carrossel-2.jpg",
+      "metadata": {
+       "altText": "JavaScript"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p1-carrossel-3.jpg",
+      "metadata": {
+       "altText": "ServiceNow"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p1-carrossel-4.jpg",
+      "metadata": {
+       "altText": "Novidades"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p1-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Quer algum tema?"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "12:00",
+   "dueAt": "2026-12-07T12:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "JavaScript moderno no ServiceNow: o que já dá para usar.\n\nA plataforma tem 3 modos de JavaScript: ECMAScript 2021 (ES12), ES5 Standards e Compatibility. O ES12 é o padrão em novas apps com escopo e, em apps globais, pode ser ligado por script.\n\nCom ele você usa let, const, arrow functions, template literals, ?. e ?? e mais.\n\nAtenção: trocar o modo de um script que já existe pode mudar o comportamento. Teste antes de subir.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia #es12",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p2-carrossel-1.jpg",
+      "metadata": {
+       "altText": "JavaScript moderno no ServiceNow"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p2-carrossel-2.jpg",
+      "metadata": {
+       "altText": "3 modos de JavaScript"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p2-carrossel-3.jpg",
+      "metadata": {
+       "altText": "Onde o ES12 vem ligado"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p2-carrossel-4.jpg",
+      "metadata": {
+       "altText": "Exemplos de sintaxe moderna"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p2-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Cuidado ao trocar o modo"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p2-carrossel-6.jpg",
+      "metadata": {
+       "altText": "Já usa ES12?"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "12:30",
+   "dueAt": "2026-12-07T12:30:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/s1-story-1230.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "19:00",
+   "dueAt": "2026-12-07T19:00:00-03:00",
+   "instagramType": "reel",
+   "schedulingType": "notification",
+   "shouldShareToFeed": true,
+   "text": "Client Script x Business Rule: quando usar cada um?\n\nClient Script roda no navegador e reage ao formulário (onLoad, onChange, onSubmit).\nBusiness Rule roda no servidor quando o registro é consultado, inserido, atualizado ou excluído.\n\nRegra prática: tela e interação, Client Script. Dados e regras de negócio, Business Rule.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/p3-reels.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "21:00",
+   "dueAt": "2026-12-07T21:00:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-07/s2-story-21h.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:00",
+   "dueAt": "2026-12-08T08:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "Uma semana de perfil no ar! Agora quero ouvir você.\n\nQual conteúdo você quer ver aqui? JavaScript, ServiceNow, novidades, dúvidas de código? Comenta que os próximos posts saem daqui.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p1-frase.jpg",
+      "metadata": {
+       "altText": "Qual conteúdo você quer ver aqui? Comenta."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:00",
+   "dueAt": "2026-12-08T12:00:00-03:00",
+   "instagramType": "post",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": true,
+   "text": "async/await sem complicação.\n\nCom async/await, o código assíncrono fica com cara de síncrono: o await espera a Promise terminar antes de seguir, e os erros você trata com try/catch.\n\nLembrete: await só funciona dentro de função async ou no topo de um módulo. O exemplo do post é JavaScript de navegador ou Node.js.\n\n#javascript #js #programacao #dev #devbrasil",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p2-carrossel-1.jpg",
+      "metadata": {
+       "altText": "async/await sem complicação"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p2-carrossel-2.jpg",
+      "metadata": {
+       "altText": "O problema do .then encadeado"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p2-carrossel-3.jpg",
+      "metadata": {
+       "altText": "Exemplo com async/await"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p2-carrossel-4.jpg",
+      "metadata": {
+       "altText": "Tratando erros com try/catch"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p2-carrossel-5.jpg",
+      "metadata": {
+       "altText": "Atenção ao usar await"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p2-carrossel-6.jpg",
+      "metadata": {
+       "altText": "Ficou mais claro?"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:30",
+   "dueAt": "2026-12-08T12:30:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/s1-story-1230.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "time": "19:00",
+   "dueAt": "2026-12-08T19:00:00-03:00",
+   "instagramType": "reel",
+   "schedulingType": "notification",
+   "shouldShareToFeed": true,
+   "text": "Brazil: a nova versão do ServiceNow.\n\nÉ a release família do segundo semestre de 2026, depois da Australia, com IA mais presente no desenvolvimento e o Feature Preview Program para testar recursos antes do lançamento.\n\nAntes de qualquer upgrade: leia as release notes e teste na sua PDI.\n\nQuer um post só com as novidades para devs? Comenta aqui.\n\n#servicenow #javascript #programacao #devbrasil #tecnologia #servicenowbrazil",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/p3-reels.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "time": "21:00",
+   "dueAt": "2026-12-08T21:00:00-03:00",
+   "instagramType": "story",
+   "schedulingType": "automatic",
+   "shouldShareToFeed": false,
+   "text": "",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/MatheusAvelar/mavelar-dev-assets/f2c9089c3b3d6997521a8b05fef7c2bc5d8d1acb/2026-12-08/s2-story-21h.jpg",
+      "metadata": {
+       "altText": "Arte do post"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
